@@ -1,0 +1,46 @@
+[
+  {
+    "id": "casio-g-shock-gw-m5610u",
+    "brand": "Casio",
+    "model": "G-Shock GW-M5610U",
+    "reference": "GW-M5610U-1",
+    "category": "Digital",
+    "movement": "Tough Solar",
+    "caseSize": "43.2mm",
+    "dialColor": "Black",
+    "image": "https://www.casio.com/content/dam/casio/product-info/locales/uk/en-gb/timepiece/product/watch/G/GW/GWM/GW-M5610U-1/assets/GW-M5610U-1_02.png"
+  },
+  {
+    "id": "longines-hydroconquest-black",
+    "brand": "Longines",
+    "model": "HydroConquest Black",
+    "reference": "L3.781.4.56.6",
+    "category": "Diver",
+    "movement": "Automatic",
+    "caseSize": "41mm",
+    "dialColor": "Black",
+    "image": "https://img.chrono24.com/images/uhren/18183850-d4uh89qgq63ku411p3qjc71h-ExtraLarge.jpg"
+  },
+  {
+    "id": "tissot-prx-powermatic-80-light-blue",
+    "brand": "Tissot",
+    "model": "PRX Powermatic 80 Light Blue",
+    "reference": "T137.407.11.351.00",
+    "category": "Sport-Dress",
+    "movement": "Automatic",
+    "caseSize": "40mm",
+    "dialColor": "Light Blue",
+    "image": "https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwe2f8f9e3/product-pictures/5f0c9cb0-604a-476e-8ba7-563133b91d5c_T137-407-11-351-00_shadow.png?sm=fit&sw=800&sh=800,gravity=center"
+  },
+  {
+    "id": "rolex-datejust-126300-white-oyster",
+    "brand": "Rolex",
+    "model": "Datejust White Oyster",
+    "reference": "126300",
+    "category": "Dress",
+    "movement": "Automatic",
+    "caseSize": "41mm",
+    "dialColor": "White",
+    "image": "https://media.rolex.com/image/upload/q_auto/f_auto/t_v7-cover-majesty-landscape/c_limit,w_1920/v1/a677b2c664f6/catalogue/2026/upright-c/m126300-0005"
+  }
+]
