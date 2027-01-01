@@ -42,5 +42,27 @@
     "caseSize": "41mm",
     "dialColor": "White",
     "image": "https://media.rolex.com/image/upload/q_auto/f_auto/t_v7-cover-majesty-landscape/c_limit,w_1920/v1/a677b2c664f6/catalogue/2026/upright-c/m126300-0005"
+  },
+  {
+    "id": "citizen-j810-s088097",
+    "brand": "Citizen",
+    "model": "Eco-Drive Super Titanium Blue",
+    "reference": "J810-S088097",
+    "category": "Sport",
+    "movement": "Eco-Drive",
+    "caseSize": "42mm",
+    "dialColor": "Blue",
+    "image": "https://citizenwatch.eu/media/thumbs/99/57/91dddf7c8289b2bd7062fa8f3d41538d9b80/1400x_crop=center;format=webp/managed/44/9d/449d35ea187acb69a5ec525b676c3702/AW1240-57L_3.png.thumb.webp"
+  },
+  {
+    "id": "casio-g-shock-gba-800-white",
+    "brand": "Casio",
+    "model": "G-Shock GBA-800 White",
+    "reference": "GBA-800-7A",
+    "category": "Sport",
+    "movement": "Quartz",
+    "caseSize": "48.6mm",
+    "dialColor": "White",
+    "image": "https://www.casio.com/content/dam/casio/product-info/locales/in/en/timepiece/product/watch/G/GB/GBA/GBA-800-7A/assets/GBA-800-7A_01.png.transform/product-panel/image.png"
   }
 ]
