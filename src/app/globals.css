@@ -717,15 +717,18 @@ code {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.55rem;
+  max-width: 100%;
 }
 
 .backdate-form .input {
   border-radius: 10px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .history-layout {
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
   gap: 1.4rem;
 }
 
@@ -734,6 +737,9 @@ code {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 1.35rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .panel-head {
@@ -846,16 +852,24 @@ code {
 .rotation-label-row {
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
   font-size: 0.86rem;
+  min-width: 0;
 }
 
 .rotation-name {
   font-weight: 500;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .rotation-val {
   color: var(--accent-strong);
   font-weight: 600;
+  flex-shrink: 0;
 }
 
 .rotation-track {
@@ -1183,7 +1197,7 @@ code {
   .hero-grid,
   .history-layout,
   .backup-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero-stats {
@@ -1192,12 +1206,41 @@ code {
 }
 
 @media (max-width: 720px) {
+  .container {
+    width: min(1200px, calc(100% - 1.5rem));
+  }
+
   .site-nav {
     display: none;
   }
 
   .header-inner {
     height: 62px;
+    gap: 0.65rem;
+  }
+
+  .header-actions {
+    gap: 0.45rem;
+    flex-shrink: 0;
+  }
+
+  .header-actions .btn-sm {
+    padding: 0.42rem 0.72rem;
+    font-size: 0.78rem;
+  }
+
+  .account-name {
+    display: none;
+  }
+
+  .account-pill {
+    gap: 0.3rem;
+    padding: 0.2rem 0.28rem 0.2rem 0.22rem;
+  }
+
+  .account-logout-btn {
+    padding: 0.28rem 0.55rem;
+    font-size: 0.74rem;
   }
 
   .search-input {
@@ -1210,6 +1253,37 @@ code {
 
   .toolbar {
     width: 100%;
+  }
+
+  .backdate-form {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .backdate-form .input,
+  .backdate-form .btn {
+    width: 100%;
+  }
+
+  .panel {
+    padding: 1rem;
+  }
+
+  .history-item {
+    gap: 0.6rem;
+    padding: 0.55rem 0.6rem;
+  }
+
+  .history-thumb {
+    width: 44px;
+    height: 34px;
+  }
+
+  .history-date {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .backup-card {

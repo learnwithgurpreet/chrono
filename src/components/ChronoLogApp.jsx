@@ -32,6 +32,17 @@ function formatShortDate(dateKey) {
   });
 }
 
+function getInitials(label) {
+  const parts = String(label || "U")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (parts.length >= 2) {
+    return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
+  }
+  return parts[0].slice(0, 2).toUpperCase();
+}
+
 function normalizeHistoryMap(data, watchMap) {
   if (!data || typeof data !== "object" || Array.isArray(data)) {
     throw new Error("Invalid JSON structure. Expected an object.");
@@ -437,9 +448,9 @@ export default function ChronoLogApp({ watches, initialUser, initialHistory }) {
                 Sign In
               </button>
             ) : (
-              <div className="account-pill">
-                <span className="account-avatar" aria-hidden="true">
-                  {(user.name || user.email || "U").slice(0, 1).toUpperCase()}
+              <div className="account-pill" title={user.name || user.email}>
+                <span className="account-avatar" aria-label={user.name || user.email}>
+                  {getInitials(user.name || user.email)}
                 </span>
                 <span className="account-name">{user.name || user.email}</span>
                 <button type="button" className="account-logout-btn" onClick={handleLogout}>
