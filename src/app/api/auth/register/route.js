@@ -2,10 +2,14 @@ import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import { getDb } from "@/lib/db";
 import { attachSessionCookie, hashPassword } from "@/lib/auth";
+import { isAccessBlocked } from "@/lib/access";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(request) {
+  if (await isAccessBlocked()) {
+    return NextResponse.json({ error: "Access passcode required." }, { status: 403 });
+  }
   try {
     const body = await request.json();
     const name = String(body.name || "").trim();

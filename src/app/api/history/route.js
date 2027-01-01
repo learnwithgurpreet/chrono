@@ -1,10 +1,14 @@
 import { NextResponse } from "next/server";
 import { getDb, loadUserHistoryMap } from "@/lib/db";
 import { getSessionUser } from "@/lib/auth";
+import { isAccessBlocked } from "@/lib/access";
 
 const DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 
 export async function GET() {
+  if (await isAccessBlocked()) {
+    return NextResponse.json({ error: "Access passcode required." }, { status: 403 });
+  }
   const user = await getSessionUser();
   if (!user) {
     return NextResponse.json(
@@ -24,6 +28,9 @@ export async function GET() {
 }
 
 export async function PUT(request) {
+  if (await isAccessBlocked()) {
+    return NextResponse.json({ error: "Access passcode required." }, { status: 403 });
+  }
   const user = await getSessionUser();
   if (!user) {
     return NextResponse.json(
@@ -69,6 +76,9 @@ export async function PUT(request) {
 }
 
 export async function DELETE(request) {
+  if (await isAccessBlocked()) {
+    return NextResponse.json({ error: "Access passcode required." }, { status: 403 });
+  }
   const user = await getSessionUser();
   if (!user) {
     return NextResponse.json(

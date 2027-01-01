@@ -1,8 +1,12 @@
 import { NextResponse } from "next/server";
 import { getDb } from "@/lib/db";
 import { attachSessionCookie, verifyPassword } from "@/lib/auth";
+import { isAccessBlocked } from "@/lib/access";
 
 export async function POST(request) {
+  if (await isAccessBlocked()) {
+    return NextResponse.json({ error: "Access passcode required." }, { status: 403 });
+  }
   try {
     const body = await request.json();
     const email = String(body.email || "").trim().toLowerCase();

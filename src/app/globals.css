@@ -1145,6 +1145,28 @@ code {
   font-size: 0.84rem;
 }
 
+/* Access Passcode Gate */
+.access-gate {
+  position: relative;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  overflow: hidden;
+}
+
+.access-gate-card {
+  position: relative;
+  z-index: 1;
+}
+
+.access-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.35rem;
+}
+
 @keyframes toast-in {
   from {
     opacity: 0;
